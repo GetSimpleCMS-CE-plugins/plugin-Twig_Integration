@@ -14,12 +14,12 @@ register_plugin(
     'multicolor',
     'https://getsimple-ce.ovh/donate',
     'Adds Twig template engine support to GetSimple CMS',
-    'plugins',
+    'theme',
     'show_twig_documentation'
 );
 
 // Sidebar menu entry
-add_action('plugins-sidebar', 'createSideMenu', array($thisfile, 'Twig Integration Docs'));
+add_action('theme-sidebar', 'createSideMenu', array($thisfile, 'Twig Integration Docs'));
 
 // Check if Twig is installed
 function is_twig_installed() {
